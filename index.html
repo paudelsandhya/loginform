@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus Workspace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+    <div class="left">
+        <div class="logo"></div>
+        <h1>NEXUS</h1>
+        <p class="tagline">Workspace Access Portal</p>
+
+        <div class="info">
+            Secure login to your dashboard, projects, and team workspace.
+        </div>
+    </div>
+
+    <form class="card" id="loginForm">
+
+        <h2>Sign in</h2>
+        <p class="sub">Welcome back. Please enter your details.</p>
+
+        <label>Email</label>
+        <input type="email" placeholder="name@company.com" required>
+
+        <label>Password</label>
+        <div class="pass">
+            <input type="password" id="password" placeholder="Enter password" required>
+            <span id="toggle">👁</span>
+        </div>
+
+        <div class="bar">
+            <div id="fill"></div>
+        </div>
+
+        <small id="msg"></small>
+
+        <div class="row">
+            <label><input type="checkbox"> Remember me</label>
+            <span>Forgot password?</span>
+        </div>
+
+        <button type="submit">Sign In</button>
+
+        <p class="secure">🔒 End-to-end encrypted session</p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
